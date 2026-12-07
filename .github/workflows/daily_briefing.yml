@@ -1,8 +1,8 @@
-﻿name: Daily Edu Briefing
+name: Daily Edu Briefing
 
 on:
   schedule:
-    - cron: '30 22 * * *'
+    - cron: '17 22 * * *'
   workflow_dispatch:
 
 permissions:
@@ -11,6 +11,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
